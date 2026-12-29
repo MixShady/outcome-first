@@ -1,0 +1,4 @@
+interface:
+  display_name: "以最终结果为准"
+  short_description: "在迭代中重审目标和最初判断，识别局部改善造成的整体退步"
+  default_prompt: "请用 $outcome-first 对照我的最终用途和已认可结果，判断当前方案是否走偏，并在授权范围内推进最有价值的一步。"
